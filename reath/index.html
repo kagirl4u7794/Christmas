@@ -75,26 +75,16 @@ figure{position:relative;margin:0;width:180px;height:205px;filter:drop-shadow(0 
     </div>
     <div class="rule"></div>
     <div class="message">
-      <div class="greeting">존경하고 사랑하는 아빠, 엄마께 💌</div>
-      <p>메리 크리스마스! 🎄</p>
+      <div class="greeting">존경하고 사랑하는 아빠, 엄마께💌</div>
+      <p>메리 크리스마스!🎄</p>
       <p>예수님의 탄생의 기쁨이<br>우리 가정에 늘 함께하길 소망해요.</p>
-      <p>매실이 떨어져 조만간 공주에서 뵙고<br>따뜻한 시간 보내요~ 💕</p>
+      <p>매실이 떨어져 조만간 공주에서 뵙고<br>따뜻한 시간 보내요~💕</p>
       <p>항상 건강하시고 늘 감사드려요!</p>
-      <div class="signature">귀염둥이 둘째 진실 올림. ✍️</div>
+      <div class="signature">귀염둥이 둘째 진실 올림.✍️</div>
     </div>
-    <button class="open-btn" id="openLetter" type="button" aria-expanded="false">편지 한 번 더 읽기 ♡</button>
-    <div class="letter-panel" id="letterPanel">올 한 해도 사랑으로 보살펴 주셔서 감사해요.<br>두 분의 건강과 평안이 언제나 함께하길 기도할게요. ❤️</div>
   </section>
   <div class="footer">WITH LOVE, ALWAYS</div>
 </main>
-<script>
-const button=document.getElementById('openLetter');
-const panel=document.getElementById('letterPanel');
-button.addEventListener('click',()=>{
-  const opened=panel.classList.toggle('show');
-  button.setAttribute('aria-expanded',String(opened));
-  button.textContent=opened?'편지 접기 ♡':'편지 한 번 더 읽기 ♡';
-});
-</script>
+
 </body>
 </html>
