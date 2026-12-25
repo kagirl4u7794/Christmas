@@ -16,62 +16,57 @@ button{cursor:pointer}.open{border:0;border-radius:99px;background:#96303b;color
 <body><div class="snow" id="snow"></div>
 <main><p class="eyebrow">A CHRISTMAS LETTER FOR YOU</p><h1>Merry Christmas</h1><p class="sub">사랑하는 엄마, 아빠께 전하는 작은 마음</p>
 <section class="card" aria-label="천사 크리스마스 카드">
-<svg viewBox="0 0 360 340" role="img" aria-label="작은 금빛 후광과 섬세한 깃털 날개, 편지를 든 사랑스러운 천사">
+<svg viewBox="0 0 360 340" role="img" aria-label="반짝이는 크리스마스트리와 선물, 눈 내리는 겨울 풍경">
 <defs>
- <radialGradient id="aSkin" cx="35%" cy="25%" r="80%"><stop stop-color="#fff0e2"/><stop offset=".65" stop-color="#f6d2bb"/><stop offset="1" stop-color="#dfa98d"/></radialGradient>
- <linearGradient id="aHair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bd8a61"/><stop offset=".48" stop-color="#8d5d40"/><stop offset="1" stop-color="#68432f"/></linearGradient>
- <linearGradient id="aRobe" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#fffefa"/><stop offset=".55" stop-color="#f6eddf"/><stop offset="1" stop-color="#ded0bd"/></linearGradient>
- <linearGradient id="aWing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#e7dce2"/></linearGradient>
- <linearGradient id="aGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bb"/><stop offset="1" stop-color="#c89543"/></linearGradient>
- <filter id="aShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="tree" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4c8968"/><stop offset="1" stop-color="#174b3d"/></linearGradient>
+ <linearGradient id="tree2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6ca27b"/><stop offset="1" stop-color="#28624d"/></linearGradient>
+ <linearGradient id="redGift" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c95b59"/><stop offset="1" stop-color="#8d2939"/></linearGradient>
+ <linearGradient id="goldGift" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d99a"/><stop offset="1" stop-color="#c69a51"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".16"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<ellipse cx="180" cy="318" rx="94" ry="10" fill="#8b6b5d" opacity=".15"/>
-<!-- delicate halo and sparkles -->
-<ellipse cx="180" cy="47" rx="43" ry="12" fill="none" stroke="url(#aGold)" stroke-width="7"/>
-<ellipse cx="180" cy="45" rx="43" ry="12" fill="none" stroke="#fff7d9" stroke-width="2"/>
-<path d="M121 63l4 8 8 1-6 5 2 8-8-4-7 4 1-8-6-5 9-1Z M239 59l3 7 7 1-5 4 1 7-6-4-6 4 1-7-5-4 7-1Z" fill="url(#aGold)"/>
-<!-- wings behind body, layered feather shapes -->
-<g filter="url(#aShadow)">
- <path d="M137 190C112 160 82 151 64 168C45 186 62 221 91 239C107 249 125 246 145 230Z" fill="url(#aWing)" stroke="#d9cbd0" stroke-width="2"/>
- <path d="M223 190C248 160 278 151 296 168C315 186 298 221 269 239C253 249 235 246 215 230Z" fill="url(#aWing)" stroke="#d9cbd0" stroke-width="2"/>
- <g fill="none" stroke="#d8cbd2" stroke-width="3" stroke-linecap="round">
-  <path d="M132 219Q101 185 72 179M127 230Q96 211 76 201M119 237Q99 231 88 220M228 219Q259 185 288 179M233 230Q264 211 284 201M241 237Q261 231 272 220"/>
-  <path d="M112 203Q101 191 91 188M248 203Q259 191 269 188" stroke="#fff" stroke-width="4"/>
- </g>
+<!-- warm window-like backdrop -->
+<circle cx="180" cy="160" r="132" fill="#f5e8d5" opacity=".28"/>
+<circle cx="180" cy="160" r="119" fill="none" stroke="#d9bd8a" stroke-width="1.5" stroke-dasharray="2 7" opacity=".7"/>
+<!-- tree shadow and trunk -->
+<ellipse cx="178" cy="300" rx="105" ry="12" fill="#806451" opacity=".15"/>
+<rect x="166" y="260" width="26" height="40" rx="5" fill="#936044"/>
+<!-- layered tree -->
+<g filter="url(#softShadow)">
+ <path d="M180 57L145 111H163L125 163H150L105 220H255L210 163H235L197 111H215Z" fill="url(#tree)" stroke="#285b49" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M180 77L151 118H169L137 163H158L121 211H239L202 163H223L191 118H208Z" fill="url(#tree2)" opacity=".6"/>
 </g>
-<!-- rounded little gown -->
-<path d="M119 293Q122 231 146 211Q161 199 180 199Q199 199 214 211Q238 231 241 293Q242 305 229 307H131Q118 305 119 293Z" fill="url(#aRobe)" stroke="#ded0bd" stroke-width="2" filter="url(#aShadow)"/>
-<path d="M153 208Q180 236 207 208L216 303H144Z" fill="#f1e6d7" opacity=".8"/>
-<path d="M155 213Q180 241 205 213" fill="none" stroke="#d7c7b2" stroke-width="2"/>
-<path d="M180 242l-7 8 7 8 7-8Z" fill="url(#aGold)"/>
-<path d="M140 286Q180 300 220 286" fill="none" stroke="#d8c8b4" stroke-width="2" opacity=".7"/>
-<!-- face and ears -->
-<circle cx="180" cy="145" r="57" fill="url(#aSkin)" stroke="#e5bda4" stroke-width="2" filter="url(#aShadow)"/>
-<ellipse cx="123" cy="148" rx="9" ry="14" fill="#f0c7ad"/><ellipse cx="237" cy="148" rx="9" ry="14" fill="#f0c7ad"/>
-<!-- soft bob hairstyle, side locks framing cheeks -->
-<path d="M123 145Q111 100 139 77Q158 60 180 67Q205 59 225 80Q250 106 237 149Q228 129 218 119Q205 111 194 112Q180 96 166 111Q144 108 123 145Z" fill="url(#aHair)"/>
-<path d="M125 126Q113 166 132 193Q140 204 150 201L148 161Q138 139 125 126Z" fill="url(#aHair)"/>
-<path d="M235 126Q247 166 228 193Q220 204 210 201L212 161Q222 139 235 126Z" fill="url(#aHair)"/>
-<path d="M132 101Q145 76 169 79M181 76Q207 70 225 99" fill="none" stroke="#d1a078" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-<path d="M124 143Q133 128 147 126M235 143Q226 128 213 126" fill="none" stroke="#6f482f" stroke-width="2" opacity=".35"/>
-<!-- expressive face -->
-<g class="eyes" fill="none" stroke="#503a31" stroke-width="4.2" stroke-linecap="round"><path d="M151 145q7 8 15 0M194 145q7 8 15 0"/></g>
-<circle cx="157" cy="146" r="2" fill="#fff"/><circle cx="200" cy="146" r="2" fill="#fff"/>
-<ellipse cx="143" cy="165" rx="10" ry="6" fill="#e98d87" opacity=".52"/><ellipse cx="217" cy="165" rx="10" ry="6" fill="#e98d87" opacity=".52"/>
-<path d="M173 174Q180 181 187 174" fill="none" stroke="#ad6158" stroke-width="3" stroke-linecap="round"/>
-<!-- arms around the letter -->
-<path d="M122 238Q136 220 153 231L166 260L148 275Q128 264 116 250Z" fill="url(#aRobe)" stroke="#ded0bd" stroke-width="2"/>
-<path d="M238 238Q224 220 207 231L194 260L212 275Q232 264 244 250Z" fill="url(#aRobe)" stroke="#ded0bd" stroke-width="2"/>
-<rect x="143" y="246" width="74" height="58" rx="6" fill="#fffaf0" stroke="#c8ad80" stroke-width="2" filter="url(#aShadow)"/>
-<path d="M146 250L180 276L214 250" fill="none" stroke="#d8c29b" stroke-width="2"/>
-<path d="M180 274c-10-9-18 4 0 17 18-13 10-26 0-17Z" fill="#b44c54"/>
-<ellipse cx="147" cy="264" rx="12" ry="11" fill="url(#aSkin)" stroke="#e5bda4"/><ellipse cx="213" cy="264" rx="12" ry="11" fill="url(#aSkin)" stroke="#e5bda4"/>
-<!-- small stitched cuff details -->
-<path d="M129 246l9 8M231 246l-9 8" stroke="#d3c2ad" stroke-width="2" stroke-linecap="round"/>
-<g fill="url(#aGold)"><path d="M66 112l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z"/><path d="M287 119l3 7 8 1-6 5 1 8-7-4-7 4 1-8-6-5 8-1Z"/><circle cx="91" cy="274" r="3"/><circle cx="269" cy="278" r="3"/></g>
+<!-- tree garland -->
+<path d="M151 122Q180 142 210 125M137 171Q180 199 224 170M120 220Q180 250 240 218" fill="none" stroke="#e8c779" stroke-width="3" stroke-linecap="round"/>
+<path d="M151 122Q180 142 210 125M137 171Q180 199 224 170M120 220Q180 250 240 218" fill="none" stroke="#fff0c4" stroke-width="1" stroke-dasharray="2 7" opacity=".9"/>
+<!-- glowing ornaments -->
+<g filter="url(#glow)">
+ <circle cx="180" cy="101" r="7" fill="#f8d887"/><circle cx="151" cy="150" r="6" fill="#c95d61"/><circle cx="204" cy="151" r="6" fill="#f3d58d"/>
+ <circle cx="171" cy="184" r="7" fill="#d56c66"/><circle cx="219" cy="197" r="6" fill="#f8d887"/><circle cx="139" cy="207" r="6" fill="#f2d68d"/>
+ <circle cx="190" cy="226" r="6" fill="#c95d61"/><circle cx="158" cy="238" r="5" fill="#f8d887"/>
+</g>
+<!-- topper star -->
+<path d="M180 34L187 49L203 51L191 62L194 78L180 70L166 78L169 62L157 51L173 49Z" fill="#e9c16e" stroke="#fff0c3" stroke-width="2" filter="url(#glow)"/>
+<!-- gift boxes -->
+<g filter="url(#softShadow)">
+ <rect x="75" y="246" width="76" height="57" rx="5" fill="url(#redGift)"/><rect x="105" y="246" width="15" height="57" fill="#f1d28b"/>
+ <path d="M112 246C85 238 89 220 104 228Q113 234 112 246C116 228 139 221 139 236Q138 247 112 246Z" fill="none" stroke="#f1d28b" stroke-width="5"/>
+ <rect x="207" y="252" width="77" height="51" rx="5" fill="url(#goldGift)"/><rect x="237" y="252" width="15" height="51" fill="#a83b49"/>
+ <path d="M244 252C218 244 223 228 237 235Q245 241 244 252C248 234 271 228 271 242Q270 253 244 252Z" fill="none" stroke="#a83b49" stroke-width="5"/>
+</g>
+<!-- little candy-cane detail -->
+<path d="M68 190V171Q68 158 81 158Q94 158 94 171V180" fill="none" stroke="#fffaf0" stroke-width="9" stroke-linecap="round"/>
+<path d="M68 180L78 187M68 165L78 172M82 159L89 166" stroke="#c65358" stroke-width="5" stroke-linecap="round"/>
+<!-- floating snow -->
+<g fill="#fffaf0" opacity=".9">
+ <circle cx="73" cy="91" r="3"/><circle cx="270" cy="91" r="4"/><circle cx="292" cy="157" r="2.5"/><circle cx="57" cy="226" r="2.5"/><circle cx="102" cy="117" r="2"/><circle cx="258" cy="235" r="3"/>
+</g>
+<g fill="none" stroke="#fff8e9" stroke-width="2" stroke-linecap="round" opacity=".85">
+ <path d="M91 68v12m-6-6h12m-10-4l8 8m0-8l-8 8M277 191v12m-6-6h12m-10-4l8 8m0-8l-8 8"/>
+</g>
 </svg>
 <p class="caption">A little letter, with love ♡</p><button class="open" id="open">편지 열어보기 ✉</button></section>
-<p class="hint">작은 천사가 사랑의 편지를 전해드려요.</p><footer>WITH LOVE, YOUR SECOND DAUGHTER</footer></main>
+<p class="hint">반짝이는 트리 아래, 사랑을 담은 편지가 기다려요.</p><footer>WITH LOVE, YOUR SECOND DAUGHTER</footer></main>
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="title"><article class="letter"><p class="top">MERRY CHRISTMAS · WITH LOVE</p><h2 id="title">존경하고 사랑하는 아빠, 엄마께 💌</h2><div class="message">메리 크리스마스!🎄
 
 예수님의 탄생의 기쁨이 우리 가정에 늘 함께하길 소망해요.
