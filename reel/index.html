@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#641d30">
+<title>Merry Christmas · A little winter reel</title>
+<style>
+*{box-sizing:border-box}
+:root{--cream:#fff4df;--gold:#e9c783;--wine:#782a3a}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#9d3e4c 0,#4d1c2b 58%,#21141d 100%);color:var(--cream);font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif;display:grid;place-items:center;padding:22px 14px;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;inset:0;pointer-events:none}
+body:before{background:radial-gradient(circle at 12% 25%,#f8d9a51c 0 1px,transparent 2px),radial-gradient(circle at 88% 65%,#fff3d51c 0 1px,transparent 2px);background-size:90px 110px,130px 150px}
+main{width:min(100%,430px);position:relative;z-index:1;text-align:center}
+.brand{font:11px Georgia,serif;letter-spacing:4px;color:#f1d39c;margin:0 0 13px}
+h1{font:clamp(34px,9vw,46px) Georgia,serif;font-weight:400;margin:0 0 7px;text-shadow:0 3px 22px #180b10}
+.lead{font-size:13px;color:#f0dcd3;margin:0 0 20px;letter-spacing:.3px}
+.reel{height:min(690px, calc(100svh - 180px));min-height:530px;max-height:690px;aspect-ratio:9/16;width:min(100%,388px);margin:auto;position:relative;overflow:hidden;border:1px solid #d8b777;border-radius:20px;background:#172b27;box-shadow:0 25px 75px #120910a8,inset 0 0 0 5px #ffffff13}
+.scene{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#172b32 0%,#28413c 43%,#6e4544 100%)}
+.moon{position:absolute;width:95px;height:95px;border-radius:50%;right:13%;top:12%;background:radial-gradient(circle at 35% 30%,#fff9e9,#e9d6ac 65%,#c49b6b);box-shadow:0 0 45px #ffe8ba66}
+.aurora{position:absolute;inset:-15% -30%;background:linear-gradient(110deg,transparent 28%,#8bb4a42b 42%,#d4c69a24 52%,transparent 68%);filter:blur(22px);transform:rotate(-14deg);animation:aurora 12s ease-in-out infinite alternate}
+@keyframes aurora{to{transform:translateX(14%) rotate(-8deg);opacity:.55}}
+.forest{position:absolute;inset:29% -5% 0}
+.pine{position:absolute;bottom:13%;width:0;height:0;border-left:70px solid transparent;border-right:70px solid transparent;border-bottom:220px solid #173d35;filter:drop-shadow(0 7px 7px #0d201e66)}
+.pine:before,.pine:after{content:"";position:absolute;left:-55px;border-left:55px solid transparent;border-right:55px solid transparent;border-bottom:155px solid #245345;top:42px}
+.pine:after{left:-39px;top:95px;border-left-width:39px;border-right-width:39px;border-bottom-width:105px;border-bottom-color:#32634d}
+.p1{left:2%;transform:scale(.8);bottom:10%;opacity:.8}.p2{left:29%;transform:scale(1.12);bottom:8%}.p3{right:0;transform:scale(.9);bottom:10%;opacity:.9}
+.tree{position:absolute;bottom:12%;left:50%;transform:translateX(-50%);width:190px;height:360px;filter:drop-shadow(0 12px 14px #091d18aa);animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{to{transform:translateX(-50%) rotate(1deg)}}
+.tree .layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:var(--w) solid transparent;border-right:var(--w) solid transparent;border-bottom:var(--h) solid var(--c)}
+.l1{top:5px;--w:34px;--h:92px;--c:#49795b}.l2{top:65px;--w:59px;--h:130px;--c:#32634d}.l3{top:140px;--w:83px;--h:155px;--c:#214d40}.l4{top:220px;--w:96px;--h:150px;--c:#183d34}
+.trunk{position:absolute;bottom:0;left:83px;width:25px;height:55px;background:#79523d;border-radius:4px}
+.star{position:absolute;top:-16px;left:83px;color:#f7d98e;font-size:37px;filter:drop-shadow(0 0 12px #ffe6a6);animation:twinkle 2.2s ease-in-out infinite}
+@keyframes twinkle{50%{transform:scale(1.16);filter:drop-shadow(0 0 22px #ffe6a6)}}
+.bauble{position:absolute;width:10px;height:10px;border-radius:50%;background:#e7c27b;box-shadow:0 0 11px #f9df9b;animation:twinkle 2.8s infinite}
+.b1{left:55px;top:125px}.b2{left:116px;top:185px;background:#b85a59}.b3{left:73px;top:250px}.b4{left:133px;top:285px;background:#b85a59}.b5{left:38px;top:315px}
+.ground{position:absolute;bottom:-8%;left:-15%;width:130%;height:27%;background:linear-gradient(#e8e2d5,#aebdb3);border-radius:50% 50% 0 0;box-shadow:0 -12px 40px #fff8e51a}
+.present{position:absolute;bottom:13%;width:75px;height:58px;background:linear-gradient(135deg,#c95c5d,#7f293d);border-radius:4px;box-shadow:0 9px 15px #0d1d1b55}
+.present:before{content:"";position:absolute;left:31px;top:0;width:12px;height:100%;background:#e9c783}
+.present:after{content:"";position:absolute;left:21px;top:-16px;width:31px;height:18px;border:4px solid #e9c783;border-radius:50% 50% 0 50%;transform:rotate(18deg)}
+.g1{left:19%;transform:scale(.85)}.g2{right:16%;bottom:12%;background:linear-gradient(135deg,#e4c98d,#a87c4b);transform:scale(.72)}
+.snow{position:absolute;inset:0;pointer-events:none}
+.flake{position:absolute;top:-12px;width:4px;height:4px;border-radius:50%;background:#fffaf0;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(25px,720px,0)}}
+.vignette{position:absolute;inset:0;background:linear-gradient(180deg,#07191a55,transparent 35%,#08171433 60%,#130d17b8 100%)}
+.copy{position:absolute;left:20px;right:20px;top:8%;z-index:2;text-align:left;animation:rise 1.4s both}
+.copy .tiny{font:10px Georgia,serif;letter-spacing:3px;color:#f3d69e}
+.copy h2{font:clamp(29px,8vw,37px) Georgia,serif;font-weight:400;line-height:1.12;margin:12px 0 9px;text-shadow:0 3px 20px #10211d}
+.copy p{font-size:12px;line-height:1.8;color:#f7e9d8;margin:0}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.bottom{position:absolute;z-index:2;left:20px;right:20px;bottom:5%;text-align:center;animation:rise 2.1s both}
+.bottom .rule{height:1px;width:50px;background:#e8c783;margin:0 auto 13px}
+.bottom p{font:italic 17px Georgia,serif;margin:0 0 14px;color:#fff1d7}
+.open{border:1px solid #f0d49c;background:#f2dfb9;color:#55313a;border-radius:99px;padding:12px 23px;font-size:13px;letter-spacing:.5px;box-shadow:0 5px 22px #0c171855;cursor:pointer}
+.open:active{transform:scale(.97)}
+.note{font-size:11px;color:#e9cfc3;margin:16px 0 0}
+.overlay{position:fixed;inset:0;z-index:8;display:grid;place-items:center;padding:18px;background:#120a10c9;backdrop-filter:blur(9px);opacity:0;visibility:hidden;transition:.3s}
+.overlay.show{opacity:1;visibility:visible}
+.letter{width:min(100%,420px);max-height:88svh;overflow:auto;background:#fff8eb;color:#493a32;padding:36px 27px 27px;border:1px solid #d9bd82;box-shadow:0 25px 90px #0009;text-align:left;transform:translateY(15px);transition:.3s;position:relative}
+.show .letter{transform:none}.letter:before{content:"";position:absolute;inset:9px;border:1px solid #d9c59c;pointer-events:none}
+.lt{font:10px Georgia,serif;letter-spacing:3px;text-align:center;color:#9b7650;margin:0 0 23px}
+.letter h3{text-align:center;font-size:19px;color:#74404a;margin:0 0 22px}
+.message{font-size:14px;line-height:2.05;white-space:pre-line;word-break:keep-all}
+.sign{text-align:right;margin-top:23px;font-size:14px;color:#8b3d43}
+.close{display:block;margin:25px auto 0;border:1px solid #b99c6b;background:transparent;color:#66563f;padding:9px 18px;border-radius:99px;font-size:12px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<p class="brand">A LITTLE CHRISTMAS MOMENT</p>
+<h1>Merry Christmas</h1>
+<p class="lead">사랑하는 엄마, 아빠께 전하는 작은 겨울 인사</p>
+<section class="reel" aria-label="눈 내리는 크리스마스 숲 애니메이션">
+<div class="scene">
+<div class="aurora"></div><div class="moon"></div>
+<div class="forest"><div class="pine p1"></div><div class="pine p2"></div><div class="pine p3"></div></div>
+<div class="tree">
+<div class="star">✦</div><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div><div class="layer l4"></div><div class="trunk"></div>
+<i class="bauble b1"></i><i class="bauble b2"></i><i class="bauble b3"></i><i class="bauble b4"></i><i class="bauble b5"></i>
+</div>
+<div class="present g1"></div><div class="present g2"></div><div class="ground"></div>
+<div class="snow" id="snow"></div><div class="vignette"></div>
+</div>
+<div class="copy"><span class="tiny">DECEMBER · A SEASON OF LOVE</span><h2>May your days<br>be merry & bright.</h2><p>반짝이는 겨울밤처럼<br>우리의 마음에도 따뜻한 사랑이 머물기를.</p></div>
+<div class="bottom"><div class="rule"></div><p>A little letter, with love ♡</p><button class="open" id="open">편지 열어보기 ✉</button></div>
+</section>
+<p class="note">화면 속 작은 겨울 풍경을 감상하고 편지를 열어보세요.</p>
+</main>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+<article class="letter"><p class="lt">MERRY CHRISTMAS · WITH LOVE</p><h3 id="letterTitle">존경하고 사랑하는 아빠, 엄마께 💌</h3>
+<div class="message">메리 크리스마스!🎄
+
+예수님의 탄생의 기쁨이 우리 가정에 늘 함께하길 소망해요.
+
+매실이 떨어져 조만간 공주에서 뵙고 따뜻한 시간 보내요~💕
+
+항상 건강하시고 늘 감사드려요!</div>
+<p class="sign">귀염둥이 둘째 진실 올림. ✍️</p><button class="close" id="close">편지 접어두기</button></article>
+</div>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<55;i++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(7+Math.random()*9)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.opacity=.35+Math.random()*.6;f.style.width=f.style.height=(2+Math.random()*3)+'px';snow.appendChild(f)}
+const overlay=document.getElementById('overlay'),open=document.getElementById('open'),close=document.getElementById('close');
+open.addEventListener('click',()=>{overlay.classList.add('show');close.focus()});
+close.addEventListener('click',()=>{overlay.classList.remove('show');open.focus()});
+overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.classList.remove('show')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')overlay.classList.remove('show')});
+</script>
+</body></html>
