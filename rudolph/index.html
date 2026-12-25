@@ -16,33 +16,34 @@ button{cursor:pointer}.open{border:0;border-radius:99px;background:#96303b;color
 <body><div class="snow" id="snow"></div>
 <main><p class="eyebrow">A CHRISTMAS LETTER FOR YOU</p><h1>Merry Christmas</h1><p class="sub">사랑하는 엄마, 아빠께 전하는 작은 마음</p>
 <section class="card" aria-label="예수님 크리스마스 카드">
-<svg viewBox="0 0 360 330" role="img" aria-label="풍성한 곱슬머리와 편지를 든 포근한 예수님 인형">
+<svg viewBox="0 0 360 330" role="img" aria-label="풍성한 자연스러운 갈색 곱슬머리와 편지를 든 포근한 예수님">
 <defs>
  <linearGradient id="robe" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffef8"/><stop offset=".55" stop-color="#f5eadb"/><stop offset="1" stop-color="#d9c7ae"/></linearGradient>
- <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9825b"/><stop offset=".42" stop-color="#805238"/><stop offset="1" stop-color="#43291f"/></linearGradient>
- <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffdfc5"/><stop offset="1" stop-color="#eeb99a"/></linearGradient>
+ <linearGradient id="hair" x1=".15" y1="0" x2=".85" y2="1"><stop stop-color="#a87551"/><stop offset=".42" stop-color="#795039"/><stop offset="1" stop-color="#42291f"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe1ca"/><stop offset="1" stop-color="#eab99b"/></linearGradient>
  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d96b65"/><stop offset="1" stop-color="#922d3b"/></linearGradient>
  <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset dy="4" result="offset"/><feComponentTransfer in="offset"><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode in="offset"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <ellipse cx="180" cy="302" rx="112" ry="12" fill="#a99478" opacity=".25"/>
-<circle cx="180" cy="112" r="91" fill="#f4d995" opacity=".13"/><circle cx="180" cy="112" r="82" fill="none" stroke="#e8bd70" stroke-width="7" opacity=".8"/><circle cx="180" cy="112" r="91" fill="none" stroke="#f8e7bd" stroke-width="2" opacity=".9"/>
-<path d="M92 300Q96 232 126 210Q149 195 180 195Q211 195 234 210Q264 232 268 300Z" fill="url(#robe)" stroke="#d7c2a5" stroke-width="2" filter="url(#softShadow)"/>
+<circle cx="180" cy="112" r="82" fill="none" stroke="#e8bd70" stroke-width="7" opacity=".8"/><circle cx="180" cy="112" r="91" fill="none" stroke="#f8e7bd" stroke-width="2" opacity=".9"/>
+<path d="M91 300Q96 232 126 210Q149 195 180 195Q211 195 234 210Q264 232 269 300Z" fill="url(#robe)" stroke="#d7c2a5" stroke-width="2" filter="url(#softShadow)"/>
 <path d="M164 198L180 222L196 198L211 300H149Z" fill="url(#red)"/>
-<!-- broad rounded hair mass, with visible side volume -->
-<path d="M180 38C139 27 108 51 99 88C82 104 82 139 94 158C84 188 103 218 129 219C143 232 163 225 174 211L186 211C197 225 217 232 231 219C257 218 276 188 266 158C278 139 278 104 261 88C252 51 221 27 180 38Z" fill="url(#hair)" stroke="#563624" stroke-width="2.5" filter="url(#softShadow)"/>
-<!-- individually sculpted plush curls framing the face -->
-<g fill="url(#hair)" stroke="#5a3826" stroke-width="1.8">
- <circle cx="105" cy="91" r="23"/><circle cx="94" cy="125" r="22"/><circle cx="99" cy="160" r="23"/><circle cx="112" cy="190" r="22"/><circle cx="135" cy="207" r="18"/>
- <circle cx="255" cy="91" r="23"/><circle cx="266" cy="125" r="22"/><circle cx="261" cy="160" r="23"/><circle cx="248" cy="190" r="22"/><circle cx="225" cy="207" r="18"/>
- <circle cx="126" cy="59" r="20"/><circle cx="153" cy="45" r="21"/><circle cx="180" cy="43" r="22"/><circle cx="207" cy="45" r="21"/><circle cx="234" cy="59" r="20"/>
-</g>
-<!-- face remains comfortably inset from the card edges -->
+<!-- One continuous, soft silhouette for the hair: no bead-like curl circles -->
+<path d="M112 174C99 159 94 139 101 120C91 99 103 76 122 66C128 43 153 34 174 43C194 29 222 39 232 57C257 63 271 87 260 109C273 129 265 155 250 171L245 206C234 220 217 220 207 204L205 158L155 158L151 205C140 222 121 218 112 203Z" fill="url(#hair)" stroke="#563624" stroke-width="2.5" filter="url(#softShadow)"/>
+<!-- natural flowing waves and curls in the hair -->
+<path d="M111 111C108 91 123 76 141 77C150 59 170 55 184 67C198 53 220 60 225 78C245 79 254 96 248 114" fill="none" stroke="#bd8b66" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+<path d="M107 132C121 119 121 103 114 94M253 130C240 116 240 101 248 91M116 165C130 151 129 137 121 127M244 165C230 151 231 137 239 127" fill="none" stroke="#bd8b66" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+<path d="M127 57C137 43 153 43 164 52M180 48C192 39 207 44 213 54M228 68C239 72 244 83 241 92" fill="none" stroke="#d1a17a" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+<!-- face -->
 <ellipse cx="180" cy="132" rx="54" ry="63" fill="url(#skin)" stroke="#e6b79b" stroke-width="1.5"/>
-<path d="M128 112C130 72 151 58 180 58C209 58 230 72 232 112C216 96 202 91 190 91C174 81 151 91 128 112Z" fill="url(#hair)"/>
+<!-- softly curved fringe -->
+<path d="M126 113C127 80 147 60 175 60C201 55 226 77 234 111C219 99 208 93 195 94C184 81 169 84 159 96C146 94 136 102 126 113Z" fill="url(#hair)"/>
+<path d="M127 119C119 146 127 172 143 187L151 169L143 124Z" fill="url(#hair)"/>
+<path d="M233 119C241 146 233 172 217 187L209 169L217 124Z" fill="url(#hair)"/>
 <g class="eyes" fill="none" stroke="#493027" stroke-width="4.2" stroke-linecap="round"><path d="M151 132q8 8 16 0M193 132q8 8 16 0"/></g>
 <ellipse cx="145" cy="151" rx="10" ry="6" fill="#e98d83" opacity=".55"/><ellipse cx="215" cy="151" rx="10" ry="6" fill="#e98d83" opacity=".55"/>
 <path d="M171 157Q180 165 189 157" fill="none" stroke="#a34c49" stroke-width="3" stroke-linecap="round"/>
-<!-- robe sleeves and letter -->
+<!-- sleeves, hands and letter -->
 <path d="M115 223Q132 204 151 225L163 250L143 269Q124 255 108 239Z" fill="url(#robe)" stroke="#dfcbb3" stroke-width="2"/>
 <path d="M245 223Q228 204 209 225L197 250L217 269Q236 255 252 239Z" fill="url(#robe)" stroke="#dfcbb3" stroke-width="2"/>
 <rect x="139" y="231" width="82" height="61" rx="7" fill="#fffaf0" stroke="#c9ad7c" stroke-width="2" filter="url(#softShadow)"/>
