@@ -16,42 +16,59 @@ button{cursor:pointer}.open{border:0;border-radius:99px;background:#96303b;color
 <body><div class="snow" id="snow"></div>
 <main><p class="eyebrow">A CHRISTMAS LETTER FOR YOU</p><h1>Merry Christmas</h1><p class="sub">사랑하는 엄마, 아빠께 전하는 작은 마음</p>
 <section class="card" aria-label="천사 크리스마스 카드">
-<svg viewBox="0 0 360 330" role="img" aria-label="작은 날개와 금빛 후광을 가진 귀여운 천사 캐릭터">
+<svg viewBox="0 0 360 340" role="img" aria-label="작은 금빛 후광과 섬세한 깃털 날개, 편지를 든 사랑스러운 천사">
 <defs>
- <linearGradient id="angelDress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#e8dccb"/></linearGradient>
- <radialGradient id="angelFace" cx="35%" cy="28%" r="75%"><stop stop-color="#ffe9d9"/><stop offset="1" stop-color="#edc2a7"/></radialGradient>
- <linearGradient id="angelWing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9dce1"/></linearGradient>
- <filter id="angelShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="aSkin" cx="35%" cy="25%" r="80%"><stop stop-color="#fff0e2"/><stop offset=".65" stop-color="#f6d2bb"/><stop offset="1" stop-color="#dfa98d"/></radialGradient>
+ <linearGradient id="aHair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bd8a61"/><stop offset=".48" stop-color="#8d5d40"/><stop offset="1" stop-color="#68432f"/></linearGradient>
+ <linearGradient id="aRobe" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#fffefa"/><stop offset=".55" stop-color="#f6eddf"/><stop offset="1" stop-color="#ded0bd"/></linearGradient>
+ <linearGradient id="aWing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#e7dce2"/></linearGradient>
+ <linearGradient id="aGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bb"/><stop offset="1" stop-color="#c89543"/></linearGradient>
+ <filter id="aShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<ellipse cx="180" cy="304" rx="94" ry="10" fill="#987b68" opacity=".16"/>
-<!-- halo -->
-<ellipse cx="180" cy="43" rx="42" ry="12" fill="none" stroke="#d9ad56" stroke-width="6" opacity=".95"/>
-<ellipse cx="180" cy="43" rx="42" ry="12" fill="none" stroke="#fff0bf" stroke-width="2"/>
-<!-- little feather wings -->
-<path d="M132 178C99 145 66 151 58 180C51 208 80 233 132 231Q149 207 132 178Z" fill="url(#angelWing)" stroke="#d9cbd0" stroke-width="2" filter="url(#angelShadow)"/>
-<path d="M228 178C261 145 294 151 302 180C309 208 280 233 228 231Q211 207 228 178Z" fill="url(#angelWing)" stroke="#d9cbd0" stroke-width="2" filter="url(#angelShadow)"/>
-<path d="M79 179Q102 178 125 210M75 196Q99 194 119 220M281 179Q258 178 235 210M285 196Q261 194 241 220" fill="none" stroke="#d8c8d0" stroke-width="3" stroke-linecap="round"/>
-<!-- robe body -->
-<path d="M119 285Q122 224 147 204Q162 193 180 193Q198 193 213 204Q238 224 241 285Q242 296 229 299H131Q118 296 119 285Z" fill="url(#angelDress)" stroke="#dfd1bd" stroke-width="2" filter="url(#angelShadow)"/>
-<path d="M162 201Q180 220 198 201L207 294H153Z" fill="#f2e8d8" opacity=".8"/>
-<!-- round face -->
-<circle cx="180" cy="139" r="59" fill="url(#angelFace)" stroke="#e4b99f" stroke-width="2" filter="url(#angelShadow)"/>
-<!-- simple soft hair cap -->
-<path d="M122 132Q119 79 161 75Q180 55 199 75Q241 81 238 132Q220 112 205 110Q190 94 178 107Q154 96 122 132Z" fill="#9a6848"/>
-<path d="M126 117Q131 87 158 84M184 80Q211 75 229 103" fill="none" stroke="#c18c64" stroke-width="5" stroke-linecap="round" opacity=".65"/>
-<!-- face -->
-<g class="eyes" fill="none" stroke="#594237" stroke-width="4.5" stroke-linecap="round"><path d="M151 143q7 7 14 0M195 143q7 7 14 0"/></g>
-<ellipse cx="145" cy="160" rx="10" ry="6" fill="#e98f88" opacity=".58"/><ellipse cx="215" cy="160" rx="10" ry="6" fill="#e98f88" opacity=".58"/>
-<path d="M173 168Q180 174 187 168" fill="none" stroke="#a85c55" stroke-width="3" stroke-linecap="round"/>
-<!-- tiny hands and envelope -->
-<path d="M126 228Q145 211 160 231L165 255L145 266Q128 254 119 243Z" fill="url(#angelDress)" stroke="#dfd1bd" stroke-width="2"/>
-<path d="M234 228Q215 211 200 231L195 255L215 266Q232 254 241 243Z" fill="url(#angelDress)" stroke="#dfd1bd" stroke-width="2"/>
-<rect x="145" y="235" width="70" height="53" rx="6" fill="#fffaf0" stroke="#c9ad7c" stroke-width="2" filter="url(#angelShadow)"/>
-<path d="M148 239L180 264L212 239" fill="none" stroke="#d5bd92" stroke-width="2"/>
-<path d="M171 264Q180 254 189 264Q188 276 180 280Q172 276 171 264Z" fill="#a43b43"/>
-<ellipse cx="145" cy="250" rx="11" ry="10" fill="url(#angelFace)" stroke="#e4b99f"/><ellipse cx="215" cy="250" rx="11" ry="10" fill="url(#angelFace)" stroke="#e4b99f"/>
-<!-- tiny star accents -->
-<g fill="#e2b65e"><path d="M75 91l5 10 11 2-8 7 2 11-10-6-10 6 2-11-8-7 11-2Z"/><path d="M282 112l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1Z"/><circle cx="104" cy="260" r="3"/><circle cx="260" cy="265" r="3"/></g>
+<ellipse cx="180" cy="318" rx="94" ry="10" fill="#8b6b5d" opacity=".15"/>
+<!-- delicate halo and sparkles -->
+<ellipse cx="180" cy="47" rx="43" ry="12" fill="none" stroke="url(#aGold)" stroke-width="7"/>
+<ellipse cx="180" cy="45" rx="43" ry="12" fill="none" stroke="#fff7d9" stroke-width="2"/>
+<path d="M121 63l4 8 8 1-6 5 2 8-8-4-7 4 1-8-6-5 9-1Z M239 59l3 7 7 1-5 4 1 7-6-4-6 4 1-7-5-4 7-1Z" fill="url(#aGold)"/>
+<!-- wings behind body, layered feather shapes -->
+<g filter="url(#aShadow)">
+ <path d="M137 190C112 160 82 151 64 168C45 186 62 221 91 239C107 249 125 246 145 230Z" fill="url(#aWing)" stroke="#d9cbd0" stroke-width="2"/>
+ <path d="M223 190C248 160 278 151 296 168C315 186 298 221 269 239C253 249 235 246 215 230Z" fill="url(#aWing)" stroke="#d9cbd0" stroke-width="2"/>
+ <g fill="none" stroke="#d8cbd2" stroke-width="3" stroke-linecap="round">
+  <path d="M132 219Q101 185 72 179M127 230Q96 211 76 201M119 237Q99 231 88 220M228 219Q259 185 288 179M233 230Q264 211 284 201M241 237Q261 231 272 220"/>
+  <path d="M112 203Q101 191 91 188M248 203Q259 191 269 188" stroke="#fff" stroke-width="4"/>
+ </g>
+</g>
+<!-- rounded little gown -->
+<path d="M119 293Q122 231 146 211Q161 199 180 199Q199 199 214 211Q238 231 241 293Q242 305 229 307H131Q118 305 119 293Z" fill="url(#aRobe)" stroke="#ded0bd" stroke-width="2" filter="url(#aShadow)"/>
+<path d="M153 208Q180 236 207 208L216 303H144Z" fill="#f1e6d7" opacity=".8"/>
+<path d="M155 213Q180 241 205 213" fill="none" stroke="#d7c7b2" stroke-width="2"/>
+<path d="M180 242l-7 8 7 8 7-8Z" fill="url(#aGold)"/>
+<path d="M140 286Q180 300 220 286" fill="none" stroke="#d8c8b4" stroke-width="2" opacity=".7"/>
+<!-- face and ears -->
+<circle cx="180" cy="145" r="57" fill="url(#aSkin)" stroke="#e5bda4" stroke-width="2" filter="url(#aShadow)"/>
+<ellipse cx="123" cy="148" rx="9" ry="14" fill="#f0c7ad"/><ellipse cx="237" cy="148" rx="9" ry="14" fill="#f0c7ad"/>
+<!-- soft bob hairstyle, side locks framing cheeks -->
+<path d="M123 145Q111 100 139 77Q158 60 180 67Q205 59 225 80Q250 106 237 149Q228 129 218 119Q205 111 194 112Q180 96 166 111Q144 108 123 145Z" fill="url(#aHair)"/>
+<path d="M125 126Q113 166 132 193Q140 204 150 201L148 161Q138 139 125 126Z" fill="url(#aHair)"/>
+<path d="M235 126Q247 166 228 193Q220 204 210 201L212 161Q222 139 235 126Z" fill="url(#aHair)"/>
+<path d="M132 101Q145 76 169 79M181 76Q207 70 225 99" fill="none" stroke="#d1a078" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+<path d="M124 143Q133 128 147 126M235 143Q226 128 213 126" fill="none" stroke="#6f482f" stroke-width="2" opacity=".35"/>
+<!-- expressive face -->
+<g class="eyes" fill="none" stroke="#503a31" stroke-width="4.2" stroke-linecap="round"><path d="M151 145q7 8 15 0M194 145q7 8 15 0"/></g>
+<circle cx="157" cy="146" r="2" fill="#fff"/><circle cx="200" cy="146" r="2" fill="#fff"/>
+<ellipse cx="143" cy="165" rx="10" ry="6" fill="#e98d87" opacity=".52"/><ellipse cx="217" cy="165" rx="10" ry="6" fill="#e98d87" opacity=".52"/>
+<path d="M173 174Q180 181 187 174" fill="none" stroke="#ad6158" stroke-width="3" stroke-linecap="round"/>
+<!-- arms around the letter -->
+<path d="M122 238Q136 220 153 231L166 260L148 275Q128 264 116 250Z" fill="url(#aRobe)" stroke="#ded0bd" stroke-width="2"/>
+<path d="M238 238Q224 220 207 231L194 260L212 275Q232 264 244 250Z" fill="url(#aRobe)" stroke="#ded0bd" stroke-width="2"/>
+<rect x="143" y="246" width="74" height="58" rx="6" fill="#fffaf0" stroke="#c8ad80" stroke-width="2" filter="url(#aShadow)"/>
+<path d="M146 250L180 276L214 250" fill="none" stroke="#d8c29b" stroke-width="2"/>
+<path d="M180 274c-10-9-18 4 0 17 18-13 10-26 0-17Z" fill="#b44c54"/>
+<ellipse cx="147" cy="264" rx="12" ry="11" fill="url(#aSkin)" stroke="#e5bda4"/><ellipse cx="213" cy="264" rx="12" ry="11" fill="url(#aSkin)" stroke="#e5bda4"/>
+<!-- small stitched cuff details -->
+<path d="M129 246l9 8M231 246l-9 8" stroke="#d3c2ad" stroke-width="2" stroke-linecap="round"/>
+<g fill="url(#aGold)"><path d="M66 112l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z"/><path d="M287 119l3 7 8 1-6 5 1 8-7-4-7 4 1-8-6-5 8-1Z"/><circle cx="91" cy="274" r="3"/><circle cx="269" cy="278" r="3"/></g>
 </svg>
 <p class="caption">A little letter, with love ♡</p><button class="open" id="open">편지 열어보기 ✉</button></section>
 <p class="hint">작은 천사가 사랑의 편지를 전해드려요.</p><footer>WITH LOVE, YOUR SECOND DAUGHTER</footer></main>
