@@ -15,48 +15,46 @@ button{cursor:pointer}.open{border:0;border-radius:99px;background:#96303b;color
 </style></head>
 <body><div class="snow" id="snow"></div>
 <main><p class="eyebrow">A CHRISTMAS LETTER FOR YOU</p><h1>Merry Christmas</h1><p class="sub">사랑하는 엄마, 아빠께 전하는 작은 마음</p>
-<section class="card" aria-label="예수님 크리스마스 카드">
-<svg viewBox="0 0 360 330" role="img" aria-label="포근한 봉제인형 느낌의 예수님 캐릭터">
+<section class="card" aria-label="천사 크리스마스 카드">
+<svg viewBox="0 0 360 330" role="img" aria-label="작은 날개와 금빛 후광을 가진 귀여운 천사 캐릭터">
 <defs>
- <radialGradient id="plushSkin" cx="38%" cy="28%" r="78%"><stop stop-color="#ffe9d8"/><stop offset=".72" stop-color="#f3cbb2"/><stop offset="1" stop-color="#dca88e"/></radialGradient>
- <linearGradient id="plushHair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a87958"/><stop offset=".42" stop-color="#765039"/><stop offset="1" stop-color="#493023"/></linearGradient>
- <linearGradient id="plushRobe" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fffdf5"/><stop offset=".65" stop-color="#f1e5d3"/><stop offset="1" stop-color="#d8c5ac"/></linearGradient>
- <linearGradient id="plushShawl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d87570"/><stop offset="1" stop-color="#87303d"/></linearGradient>
- <filter id="toyShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feOffset dy="5" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="angelDress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#e8dccb"/></linearGradient>
+ <radialGradient id="angelFace" cx="35%" cy="28%" r="75%"><stop stop-color="#ffe9d9"/><stop offset="1" stop-color="#edc2a7"/></radialGradient>
+ <linearGradient id="angelWing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9dce1"/></linearGradient>
+ <filter id="angelShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset dy="4" result="o"/><feComponentTransfer in="o"><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<ellipse cx="180" cy="305" rx="103" ry="12" fill="#8f6e58" opacity=".2"/>
-<circle cx="180" cy="111" r="91" fill="none" stroke="#e5bd78" stroke-width="5" opacity=".7"/>
-<!-- plush body -->
-<path d="M82 300Q85 239 119 218Q144 202 180 202Q216 202 241 218Q275 239 278 300Q278 308 267 308H93Q82 308 82 300Z" fill="url(#plushRobe)" stroke="#d8c5ad" stroke-width="2" filter="url(#toyShadow)"/>
-<path d="M153 207Q180 234 207 207L220 305H140Z" fill="url(#plushShawl)"/>
-<path d="M151 211Q163 238 180 244Q197 238 209 211" fill="none" stroke="#f0b5a2" stroke-width="4" opacity=".75"/>
-<!-- back hair: one soft, broad silhouette -->
-<path d="M103 160Q86 135 96 108Q91 83 113 66Q126 39 157 43Q177 28 198 41Q230 35 245 62Q272 76 263 108Q277 137 255 165L249 202Q239 223 220 211L211 164H149L140 211Q120 222 109 202Z" fill="url(#plushHair)" stroke="#513625" stroke-width="3" filter="url(#toyShadow)"/>
-<!-- softly sculpted broad waves, not separate bead-like curls -->
-<path d="M105 113Q108 79 137 73Q151 48 177 61Q199 43 221 66Q251 69 256 104" fill="none" stroke="#c0926d" stroke-width="9" stroke-linecap="round" opacity=".45"/>
-<path d="M111 148Q130 126 123 100M249 147Q230 126 237 100M119 181Q137 162 132 143M241 181Q223 162 228 143" fill="none" stroke="#bd8b67" stroke-width="7" stroke-linecap="round" opacity=".4"/>
+<ellipse cx="180" cy="304" rx="94" ry="10" fill="#987b68" opacity=".16"/>
+<!-- halo -->
+<ellipse cx="180" cy="43" rx="42" ry="12" fill="none" stroke="#d9ad56" stroke-width="6" opacity=".95"/>
+<ellipse cx="180" cy="43" rx="42" ry="12" fill="none" stroke="#fff0bf" stroke-width="2"/>
+<!-- little feather wings -->
+<path d="M132 178C99 145 66 151 58 180C51 208 80 233 132 231Q149 207 132 178Z" fill="url(#angelWing)" stroke="#d9cbd0" stroke-width="2" filter="url(#angelShadow)"/>
+<path d="M228 178C261 145 294 151 302 180C309 208 280 233 228 231Q211 207 228 178Z" fill="url(#angelWing)" stroke="#d9cbd0" stroke-width="2" filter="url(#angelShadow)"/>
+<path d="M79 179Q102 178 125 210M75 196Q99 194 119 220M281 179Q258 178 235 210M285 196Q261 194 241 220" fill="none" stroke="#d8c8d0" stroke-width="3" stroke-linecap="round"/>
+<!-- robe body -->
+<path d="M119 285Q122 224 147 204Q162 193 180 193Q198 193 213 204Q238 224 241 285Q242 296 229 299H131Q118 296 119 285Z" fill="url(#angelDress)" stroke="#dfd1bd" stroke-width="2" filter="url(#angelShadow)"/>
+<path d="M162 201Q180 220 198 201L207 294H153Z" fill="#f2e8d8" opacity=".8"/>
+<!-- round face -->
+<circle cx="180" cy="139" r="59" fill="url(#angelFace)" stroke="#e4b99f" stroke-width="2" filter="url(#angelShadow)"/>
+<!-- simple soft hair cap -->
+<path d="M122 132Q119 79 161 75Q180 55 199 75Q241 81 238 132Q220 112 205 110Q190 94 178 107Q154 96 122 132Z" fill="#9a6848"/>
+<path d="M126 117Q131 87 158 84M184 80Q211 75 229 103" fill="none" stroke="#c18c64" stroke-width="5" stroke-linecap="round" opacity=".65"/>
 <!-- face -->
-<ellipse cx="180" cy="137" rx="58" ry="67" fill="url(#plushSkin)" stroke="#dfb49a" stroke-width="2"/>
-<!-- fringe and side locks sit naturally over the face edge -->
-<path d="M122 124Q119 83 151 67Q180 51 209 68Q238 84 238 124Q219 105 202 105Q188 89 174 103Q153 96 122 124Z" fill="url(#plushHair)"/>
-<path d="M123 119Q111 151 130 184Q137 195 147 197L146 151Q137 132 123 119Z" fill="url(#plushHair)"/>
-<path d="M237 119Q249 151 230 184Q223 195 213 197L214 151Q223 132 237 119Z" fill="url(#plushHair)"/>
-<path d="M135 87Q148 69 166 73M181 68Q201 63 216 82" fill="none" stroke="#c69a76" stroke-width="4" stroke-linecap="round" opacity=".55"/>
-<!-- simple embroidered face -->
-<g class="eyes" fill="none" stroke="#50372c" stroke-width="4.5" stroke-linecap="round"><path d="M151 137q8 8 16 0M193 137q8 8 16 0"/></g>
-<ellipse cx="143" cy="157" rx="11" ry="7" fill="#e98f88" opacity=".55"/><ellipse cx="217" cy="157" rx="11" ry="7" fill="#e98f88" opacity=".55"/>
-<path d="M170 164Q180 173 190 164" fill="none" stroke="#a64e4d" stroke-width="3.5" stroke-linecap="round"/>
-<!-- little arms and letter -->
-<path d="M105 235Q119 213 143 226L160 258L139 278Q116 263 99 248Z" fill="url(#plushRobe)" stroke="#d7c4ac" stroke-width="2"/>
-<path d="M255 235Q241 213 217 226L200 258L221 278Q244 263 261 248Z" fill="url(#plushRobe)" stroke="#d7c4ac" stroke-width="2"/>
-<rect x="140" y="237" width="80" height="59" rx="8" fill="#fffaf0" stroke="#c9ad7c" stroke-width="2" filter="url(#toyShadow)"/>
-<path d="M143 241L180 269L217 241" fill="none" stroke="#d5bd92" stroke-width="2"/>
-<path d="M169 267Q180 254 191 267Q190 280 180 285Q170 280 169 267Z" fill="#a43b43"/>
-<ellipse cx="145" cy="254" rx="13" ry="12" fill="url(#plushSkin)" stroke="#dfb49a"/><ellipse cx="215" cy="254" rx="13" ry="12" fill="url(#plushSkin)" stroke="#dfb49a"/>
-<g fill="#e9bd62"><path d="M48 101l5 10 11 2-8 7 2 11-10-6-10 6 2-11-8-7 11-2Z"/><circle cx="292" cy="171" r="4"/><circle cx="65" cy="273" r="3"/><circle cx="285" cy="77" r="3"/></g>
+<g class="eyes" fill="none" stroke="#594237" stroke-width="4.5" stroke-linecap="round"><path d="M151 143q7 7 14 0M195 143q7 7 14 0"/></g>
+<ellipse cx="145" cy="160" rx="10" ry="6" fill="#e98f88" opacity=".58"/><ellipse cx="215" cy="160" rx="10" ry="6" fill="#e98f88" opacity=".58"/>
+<path d="M173 168Q180 174 187 168" fill="none" stroke="#a85c55" stroke-width="3" stroke-linecap="round"/>
+<!-- tiny hands and envelope -->
+<path d="M126 228Q145 211 160 231L165 255L145 266Q128 254 119 243Z" fill="url(#angelDress)" stroke="#dfd1bd" stroke-width="2"/>
+<path d="M234 228Q215 211 200 231L195 255L215 266Q232 254 241 243Z" fill="url(#angelDress)" stroke="#dfd1bd" stroke-width="2"/>
+<rect x="145" y="235" width="70" height="53" rx="6" fill="#fffaf0" stroke="#c9ad7c" stroke-width="2" filter="url(#angelShadow)"/>
+<path d="M148 239L180 264L212 239" fill="none" stroke="#d5bd92" stroke-width="2"/>
+<path d="M171 264Q180 254 189 264Q188 276 180 280Q172 276 171 264Z" fill="#a43b43"/>
+<ellipse cx="145" cy="250" rx="11" ry="10" fill="url(#angelFace)" stroke="#e4b99f"/><ellipse cx="215" cy="250" rx="11" ry="10" fill="url(#angelFace)" stroke="#e4b99f"/>
+<!-- tiny star accents -->
+<g fill="#e2b65e"><path d="M75 91l5 10 11 2-8 7 2 11-10-6-10 6 2-11-8-7 11-2Z"/><path d="M282 112l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1Z"/><circle cx="104" cy="260" r="3"/><circle cx="260" cy="265" r="3"/></g>
 </svg>
 <p class="caption">A little letter, with love ♡</p><button class="open" id="open">편지 열어보기 ✉</button></section>
-<p class="hint">예수님이 사랑의 편지를 전해드려요.</p><footer>WITH LOVE, YOUR SECOND DAUGHTER</footer></main>
+<p class="hint">작은 천사가 사랑의 편지를 전해드려요.</p><footer>WITH LOVE, YOUR SECOND DAUGHTER</footer></main>
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="title"><article class="letter"><p class="top">MERRY CHRISTMAS · WITH LOVE</p><h2 id="title">존경하고 사랑하는 아빠, 엄마께 💌</h2><div class="message">메리 크리스마스!🎄
 
 예수님의 탄생의 기쁨이 우리 가정에 늘 함께하길 소망해요.
