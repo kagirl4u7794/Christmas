@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7e252c">
+<title>For Mom & Dad · Merry Christmas</title>
+<style>
+:root{--wine:#7e252c;--wine2:#a84449;--cream:#fff8ed;--ink:#4c3430;--gold:#c69a58}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body{min-height:100svh;display:grid;place-items:center;padding:28px 16px;background:radial-gradient(ellipse at 50% 12%,#b75a58 0,#8c3038 42%,#5c1d28 100%);color:var(--ink);overflow-x:hidden}
+body:before,body:after{content:"✦  ·   ✧     ·  ✦";position:fixed;color:#f7e6c6;opacity:.38;letter-spacing:2.4rem;font-size:13px;pointer-events:none;animation:drift 9s ease-in-out infinite alternate}
+body:before{top:10%;left:4%}body:after{bottom:9%;right:2%;animation-delay:-4s}
+@keyframes drift{to{transform:translateY(18px);opacity:.7}}
+.scene{width:min(100%,440px);position:relative}
+.eyebrow{text-align:center;color:#f4dcb8;letter-spacing:.25em;font-size:10px;margin-bottom:15px}
+.card{position:relative;background:linear-gradient(145deg,#fffaf1,#f7ead9);border:1px solid rgba(255,231,192,.8);border-radius:22px;padding:28px 23px 25px;box-shadow:0 22px 70px #310e1d80, inset 0 0 0 5px #fff8ed, inset 0 0 0 6px #e8d3b4;overflow:hidden}
+.card:before{content:"";position:absolute;inset:13px;border:1px solid #d9bd96;border-radius:13px;pointer-events:none}
+.topline{text-align:center;color:#9b7652;font-family:Georgia,serif;font-size:11px;letter-spacing:.22em}
+h1{text-align:center;font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--wine);font-size:clamp(27px,7vw,34px);line-height:1.2;margin:10px 0 0}
+.subtitle{text-align:center;color:#a47d58;font-size:12px;letter-spacing:.08em;margin-top:7px}
+.art{height:220px;display:grid;place-items:center;position:relative;margin:5px 0 3px}
+.art:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#f3dfc6 0,#f5e8d7 56%,#f5e8d700 72%)}
+figure{position:relative;margin:0;width:180px;height:205px;filter:drop-shadow(0 9px 8px #76504425);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-5px)}}
+.wing{position:absolute;top:65px;width:48px;height:72px;background:linear-gradient(145deg,#fffdf6,#e9ddce);border-radius:80% 35% 70% 40%;z-index:0}
+.wing.left{left:9px;transform:rotate(-25deg)}.wing.right{right:9px;transform:scaleX(-1) rotate(-25deg)}
+.halo{position:absolute;left:64px;top:4px;width:53px;height:17px;border:3px solid #d2a85e;border-radius:50%;transform:rotate(-8deg);opacity:.9}
+.hair{position:absolute;z-index:3;top:28px;left:37px;width:106px;height:105px;border-radius:48% 48% 43% 43%;background:radial-gradient(circle at 27% 25%,#8a5b43 0 14%,transparent 15%),radial-gradient(circle at 49% 13%,#a06c50 0 17%,transparent 18%),radial-gradient(circle at 72% 25%,#80513d 0 16%,transparent 17%),radial-gradient(circle at 19% 53%,#9b674c 0 17%,transparent 18%),radial-gradient(circle at 82% 55%,#8b5942 0 18%,transparent 19%),radial-gradient(circle at 50% 50%,#9a674c 0 57%,#754832 75%);box-shadow:inset 4px 5px 8px #d49b7460}
+.face{position:absolute;z-index:4;top:53px;left:51px;width:78px;height:76px;border-radius:48% 48% 46% 46%;background:linear-gradient(145deg,#f8d8bd,#eebf9f);box-shadow:inset -4px -5px 7px #d9947960}
+.eye{position:absolute;top:34px;width:5px;height:7px;border-radius:50%;background:#49302a;animation:blink 5s infinite}
+.eye.l{left:21px}.eye.r{right:21px}
+@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.12)}}
+.cheek{position:absolute;top:45px;width:14px;height:8px;border-radius:50%;background:#e88e83;opacity:.58;filter:blur(2px)}
+.cheek.l{left:7px}.cheek.r{right:7px}
+.smile{position:absolute;left:34px;top:47px;width:10px;height:6px;border-bottom:1.5px solid #a85e56;border-radius:0 0 12px 12px}
+.bodyplush{position:absolute;z-index:2;left:40px;top:117px;width:100px;height:77px;border-radius:48% 48% 27% 27%;background:linear-gradient(130deg,#fffdf8,#e9dfd2);box-shadow:inset -5px -5px 8px #d9cabc}
+.scarf{position:absolute;z-index:5;left:44px;top:119px;width:92px;height:21px;background:linear-gradient(90deg,#9e3039,#c65a58,#8b2633);border-radius:50% 50% 42% 42%;transform:rotate(-4deg);box-shadow:0 3px 4px #6e202c30}
+.scarf:after{content:"";position:absolute;right:9px;top:12px;width:18px;height:39px;background:linear-gradient(90deg,#8b2633,#b84b4d);border-radius:3px 3px 9px 9px;transform:rotate(-12deg)}
+.letter{position:absolute;z-index:6;left:68px;top:145px;width:48px;height:35px;background:#fff9ed;border:1px solid #d7bd98;transform:rotate(-7deg);box-shadow:0 3px 5px #76504425}
+.letter:before{content:"";position:absolute;left:0;top:0;border-left:23px solid transparent;border-right:23px solid transparent;border-top:18px solid #ead8bd}
+.letter:after{content:"♥";position:absolute;left:18px;top:15px;color:#a83d45;font-size:11px}
+.spark{position:absolute;color:#c79b5c;font-size:17px}.s1{left:34px;top:53px}.s2{right:34px;top:75px}.s3{right:54px;bottom:20px;font-size:12px}
+.rule{width:44px;height:1px;background:#d5b98f;margin:8px auto 17px}
+.message{text-align:center;font-size:14px;line-height:2;color:#624640;word-break:keep-all;position:relative;z-index:1}
+.message .greeting{font-size:17px;font-weight:700;color:#7e3036;margin-bottom:8px}
+.message p{margin:5px 0}
+.signature{margin-top:14px;color:#9a6b53;font-size:13px}
+.open-btn{display:block;margin:21px auto 0;padding:12px 23px;border:1px solid #9d5553;border-radius:999px;background:#842c34;color:#fff8ed;font-size:13px;letter-spacing:.08em;cursor:pointer;box-shadow:0 5px 12px #6b26332b;transition:transform .2s,background .2s}
+.open-btn:hover{transform:translateY(-2px);background:#9a3940}
+.letter-panel{display:none;margin:18px 4px 0;padding:15px 13px;border-top:1px solid #ddc7a7;text-align:center;color:#77534a;font-size:13px;line-height:1.9;animation:appear .5s ease}
+.letter-panel.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.footer{text-align:center;color:#f3dcb9;font-family:Georgia,serif;font-size:11px;letter-spacing:.18em;margin-top:17px;opacity:.85}
+@media(max-width:380px){.card{padding:25px 18px 22px}.art{height:205px}.message{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="scene">
+  <div class="eyebrow">A LITTLE CHRISTMAS LOVE</div>
+  <section class="card" aria-label="부모님께 드리는 크리스마스 카드">
+    <div class="topline">MERRY CHRISTMAS</div>
+    <h1>For Mom &amp; Dad</h1>
+    <div class="subtitle">사랑하는 우리 부모님께</div>
+    <div class="art" aria-hidden="true">
+      <span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
+      <figure>
+        <div class="halo"></div><div class="wing left"></div><div class="wing right"></div>
+        <div class="hair"></div>
+        <div class="face"><i class="eye l"></i><i class="eye r"></i><i class="cheek l"></i><i class="cheek r"></i><i class="smile"></i></div>
+        <div class="bodyplush"></div><div class="scarf"></div><div class="letter"></div>
+      </figure>
+    </div>
+    <div class="rule"></div>
+    <div class="message">
+      <div class="greeting">존경하고 사랑하는 아빠, 엄마께 💌</div>
+      <p>메리 크리스마스! 🎄</p>
+      <p>예수님의 탄생의 기쁨이<br>우리 가정에 늘 함께하길 소망해요.</p>
+      <p>매실이 떨어져 조만간 공주에서 뵙고<br>따뜻한 시간 보내요~ 💕</p>
+      <p>항상 건강하시고 늘 감사드려요!</p>
+      <div class="signature">귀염둥이 둘째 진실 올림. ✍️</div>
+    </div>
+    <button class="open-btn" id="openLetter" type="button" aria-expanded="false">편지 한 번 더 읽기 ♡</button>
+    <div class="letter-panel" id="letterPanel">올 한 해도 사랑으로 보살펴 주셔서 감사해요.<br>두 분의 건강과 평안이 언제나 함께하길 기도할게요. ❤️</div>
+  </section>
+  <div class="footer">WITH LOVE, ALWAYS</div>
+</main>
+<script>
+const button=document.getElementById('openLetter');
+const panel=document.getElementById('letterPanel');
+button.addEventListener('click',()=>{
+  const opened=panel.classList.toggle('show');
+  button.setAttribute('aria-expanded',String(opened));
+  button.textContent=opened?'편지 접기 ♡':'편지 한 번 더 읽기 ♡';
+});
+</script>
+</body>
+</html>
